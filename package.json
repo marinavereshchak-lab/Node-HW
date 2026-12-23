@@ -1,0 +1,19 @@
+{
+  "name": "node-homework",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Marina Kolesnikova",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "globals": "^17.15.1",
+    "prettier": "^3.10.3"
+  }
+}
